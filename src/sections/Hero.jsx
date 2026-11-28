@@ -34,6 +34,14 @@ function Hero() {
           <a href="#contact" className="secondary-btn">
             Let's Talk
           </a>
+
+          <a
+            href="/Suraj-Kumar-CV.pdf"
+            className="secondary-btn"
+            download="Suraj-Kumar-CV.pdf"
+          >
+            Download CV ↓
+          </a>
         </div>
       </motion.div>
 
